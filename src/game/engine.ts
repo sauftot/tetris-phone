@@ -87,11 +87,12 @@ export function getGhostRow(board: Board, piece: ActivePiece): number {
 }
 
 function createSpawnPiece(type: TetrominoType): ActivePiece {
-  // Place piece just at the top of the visible playfield (rows 2..4)
+  // Spawn immediately visible in the top row(s) of the playfield
+  // (I-piece uses rowOffset=1 so row=BUFFER_ROWS-1 places it right at row BUFFER_ROWS)
   return {
     type,
     rotation: 0,
-    row: BUFFER_ROWS - 2,
+    row: BUFFER_ROWS - 1,
     col: 3,
   };
 }

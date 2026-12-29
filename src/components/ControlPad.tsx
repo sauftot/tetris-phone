@@ -203,7 +203,7 @@ const styles = StyleSheet.create({
   },
   cluster: {
     gap: 7,
-    alignItems: 'center',
+    alignItems: 'stretch',
   },
   row: {
     flexDirection: 'row',
@@ -239,6 +239,7 @@ const styles = StyleSheet.create({
     borderColor: 'rgba(255, 138, 31, 0.42)',
   },
   btnWide: {
+    flex: 1,
     minWidth: 116,
     height: 42,
   },
