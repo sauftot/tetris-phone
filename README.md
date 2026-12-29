@@ -25,7 +25,16 @@ A native mobile Tetris game built for **iPhone (primary)** and **Android** using
 
 ---
 
-## Install on Your Phone (No App Stores!)
+## Install on Your Phone (No App Stores — €0!)
+
+### iPhone — Full-Screen Home Screen App (Free, Offline, Never Expires)
+
+No App Store, no TestFlight, and no €99 Apple Developer account required:
+
+1. Open **[https://sauftot.github.io/tetris-phone/](https://sauftot.github.io/tetris-phone/)** in **Safari** on your iPhone.
+2. Tap the **Share** button (`⬆` at the bottom of Safari).
+3. Scroll down and tap **Add to Home Screen** → **Add**.
+4. Launch **Tetris** from your Home Screen — it opens full-screen with its custom icon, no Safari bar, safe-area Dynamic Island support, and works **offline**!
 
 ### Android — Direct APK Install (1-Tap)
 
@@ -35,24 +44,16 @@ No Google Play Store needed:
 2. Download **`tetris-android.apk`**.
 3. Tap the downloaded file → if prompted, tap **Settings** and enable **Install unknown apps** for your browser/files app → tap **Install**.
 
-*(Optional Android "TestFlight" experience: set `FIREBASE_APP_ID` and `FIREBASE_TOKEN` in GitHub Secrets so every push automatically notifies testers via **Firebase App Distribution**.)*
+*(You can also install the PWA on Android via Chrome → Menu `⋮` → **Install app**, or enable **Firebase App Distribution** via `FIREBASE_APP_ID` / `FIREBASE_TOKEN` secrets.)*
 
 ---
 
-### iPhone — TestFlight Install
+### iPhone — Native App Options (TestFlight or Expo Go)
 
-1. Install Apple's free **[TestFlight](https://apps.apple.com/app/testflight/id899247664)** app on your iPhone.
-2. Open your TestFlight invite link (from App Store Connect → TestFlight → Internal or External Testing) and tap **Install**.
+If you want native iOS Taptic Engine haptics:
 
-#### Instant Free iPhone Preview (No Apple Developer Account Needed)
-Want to play on your iPhone right now without TestFlight?
-1. Install **Expo Go** from the iOS App Store.
-2. Run locally on your computer:
-   ```bash
-   npm install
-   npm start
-   ```
-3. Scan the QR code with your iPhone Camera to launch immediately (use `npx expo start --tunnel` if your phone and computer are on different networks).
+- **Free Instant Native Preview (Expo Go)**: Install **Expo Go** from the App Store, run `npm install && npm start` locally, and scan the QR code with your iPhone Camera (use `npx expo start --tunnel` if on separate networks).
+- **TestFlight (requires paid Apple Developer Program)**: Install Apple's **[TestFlight](https://apps.apple.com/app/testflight/id899247664)** app and configure the CI/CD secrets below.
 
 ---
 

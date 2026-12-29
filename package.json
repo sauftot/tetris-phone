@@ -28,7 +28,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "testflight": "npx eas-cli build --platform ios --profile testflight --auto-submit",
-    "build:android-apk": "npx expo prebuild --platform android && cd android && ./gradlew assembleRelease"
+    "build:android-apk": "npx expo prebuild --platform android && cd android && ./gradlew assembleRelease",
+    "build:pwa": "npx expo export --platform web --output-dir web-dist && node scripts/prepare-pwa.js web-dist"
   },
   "private": true
 }
